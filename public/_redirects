@@ -1,0 +1,7 @@
+# Bro & Arrow moved to its own address (2026-11-04). Both spellings of the old path.
+/BroArrow https://broarrow.cheezfish.com/ 301
+/BroArrow/ https://broarrow.cheezfish.com/ 301
+/BroArrow/* https://broarrow.cheezfish.com/:splat 301
+/broarrow https://broarrow.cheezfish.com/ 301
+/broarrow/ https://broarrow.cheezfish.com/ 301
+/broarrow/* https://broarrow.cheezfish.com/:splat 301
