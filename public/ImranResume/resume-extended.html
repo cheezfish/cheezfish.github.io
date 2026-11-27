@@ -1,0 +1,308 @@
+<title>Imran Aziz CV</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: ink-blue masthead with contact on the right, a strip of three figures, then a wide column of work beside a tinted sidebar. */
+:root{
+  --bg:#e9edf3; --paper:#ffffff; --fg:#121820; --muted:#566275; --rule:#d9dfe8;
+  --ink:#0d2a5c; --ink-fg:#ffffff; --ink-soft:#b9c8e6;
+  --accent:#1a5cff; --panel:#f3f6fb; --chip:#e8eefb; --chip-fg:#17418f;
+  --display:"Space Grotesk","IBM Plex Sans",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0e14; --paper:#141922; --fg:#e8edf4; --muted:#98a3b5; --rule:#262e3b;
+  --ink:#0a1a3a; --ink-fg:#ffffff; --ink-soft:#a9bbe0;
+  --accent:#7aa6ff; --panel:#1a212d; --chip:#1f2a42; --chip-fg:#b7cdff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b0e14; --paper:#141922; --fg:#e8edf4; --muted:#98a3b5; --rule:#262e3b;
+  --ink:#0a1a3a; --ink-fg:#ffffff; --ink-soft:#a9bbe0;
+  --accent:#7aa6ff; --panel:#1a212d; --chip:#1f2a42; --chip-fg:#b7cdff; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:14.5px/1.55 var(--body);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.draft{max-width:960px;margin:0 auto 14px;font:12px/1.5 var(--mono);color:var(--muted)}
+.draft b{color:var(--fg);font-weight:500}
+.sheet{max-width:960px;margin:0 auto;background:var(--paper);box-shadow:0 1px 2px rgba(10,20,40,.08),0 12px 40px rgba(10,20,40,.10)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+
+/* masthead */
+.mast{background:var(--ink);color:var(--ink-fg);padding:clamp(24px,5vw,44px) clamp(20px,5vw,48px) 0}
+.mast-top{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-end}
+h1{font-size:clamp(40px,7vw,64px);line-height:.95;letter-spacing:-.03em;font-weight:700}
+.role{margin-top:12px;font:500 12.5px/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft)}
+.contact{display:grid;gap:3px;font:13px/1.5 var(--mono);color:var(--ink-soft);text-align:right}
+.contact a{color:var(--ink-fg);text-decoration:none;border-bottom:1px solid transparent}
+.contact a:hover,.contact a:focus-visible{border-color:var(--ink-fg);outline:none}
+.lede{margin:26px 0 0;max-width:40em;font:500 clamp(17px,2.3vw,20px)/1.42 var(--display);color:var(--ink-fg)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:30px;border-top:1px solid rgba(255,255,255,.18)}
+.strip div{padding:18px 18px 20px 0;display:grid;gap:4px}
+.strip div+div{padding-left:20px;border-left:1px solid rgba(255,255,255,.18)}
+.strip b{font:700 clamp(30px,4.5vw,40px)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.strip span{font-size:13px;line-height:1.35;color:var(--ink-soft);max-width:22ch}
+
+/* body columns */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:0}
+.main{padding:clamp(22px,4vw,38px) clamp(20px,4vw,40px) 44px clamp(20px,5vw,48px);display:grid;gap:34px;align-content:start}
+.side{background:var(--panel);padding:clamp(22px,4vw,38px) clamp(20px,3vw,30px) 44px;display:grid;gap:30px;align-content:start;border-left:1px solid var(--rule)}
+h2{display:flex;align-items:center;gap:12px;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+h2::after{content:"";flex:1;height:1px;background:var(--rule)}
+.stack-col{display:grid;gap:26px}
+.item{display:grid;gap:7px}
+.head{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;justify-content:space-between}
+.head h3{font-size:19px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.kind{display:block;font:400 13px/1.4 var(--body);color:var(--muted);margin-top:2px}
+.when{font:12px/1.4 var(--mono);color:var(--muted);white-space:nowrap}
+.item p{margin:0;max-width:66ch}
+.item ul{margin:2px 0 0;padding-left:17px;display:grid;gap:3px;max-width:66ch}
+.item li::marker{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.chips span{font:500 11px/1 var(--mono);color:var(--chip-fg);background:var(--chip);padding:5px 8px;border-radius:3px}
+.roles{display:grid;gap:16px}
+.roles .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 16px;align-items:baseline}
+.roles h3{font-size:15.5px;font-weight:700}
+.roles .kind{display:inline;margin:0 0 0 6px}
+.roles p{grid-column:1/-1;margin:0;color:var(--muted);max-width:66ch;font-size:14px}
+
+/* sidebar */
+.side h2{margin-bottom:14px}
+.skill{display:grid;gap:3px;margin:0 0 12px;font-size:13.5px;line-height:1.5}
+.skill:last-child{margin-bottom:0}
+.skill dt{font:500 11.5px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--fg)}
+.skill dd{margin:0;color:var(--muted)}
+.side .edu h3{font-size:15px;line-height:1.3;font-weight:700}
+.side .edu .when{display:block;margin:3px 0 8px}
+.side p,.side ul{margin:0;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.side ul{padding-left:16px;display:grid;gap:3px}
+.side li::marker{color:var(--accent)}
+.life{list-style:none;padding-left:0 !important;gap:8px !important}
+.life li{padding-left:0}
+.life b{color:var(--fg);font-weight:600}
+
+@media (max-width:760px){
+  .cols{grid-template-columns:1fr}
+  .side{border-left:0;border-top:1px solid var(--rule)}
+  .contact{text-align:left}
+  .strip div+div{padding-left:0;border-left:0}
+  .strip div{border-top:0}
+}
+@media (prefers-reduced-motion:no-preference){.contact a{transition:border-color .15s}}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff;padding:0;font-size:10px;line-height:1.45}
+  .draft{display:none}
+  .sheet{box-shadow:none;max-width:none;width:100%}
+  html,body{margin:0}
+  .mast{padding:8mm 10mm 0}
+  h1{font-size:44px}
+  .lede{font-size:14.5px;margin-top:14px;max-width:none}
+  .strip{margin-top:12px}
+  .strip div{padding:8px 12px 9px 0}
+  .strip div+div{padding-left:14px}
+  .strip b{font-size:28px}
+  .strip span{font-size:10px}
+  html{background:linear-gradient(to right,#fff calc(100% - 58mm),var(--panel) 0)}
+  .sheet{background:transparent}
+  .cols{display:flex;align-items:stretch}
+  .main,.side{box-sizing:border-box}
+  .main{display:block;flex:1;min-width:0;padding:6mm 8mm 5mm 10mm;gap:14px}
+  .main>section{margin-bottom:14px}
+  .side{grid-template-columns:minmax(0,1fr)}
+  .side .when{white-space:normal}
+  .side{width:58mm;flex:none;padding:6mm 6mm 5mm;gap:14px;background:var(--panel);border-left:0}
+  .main,.side{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .stack-col{gap:11px}
+  .roles{gap:8px}
+  .head h3{font-size:14.5px}
+  .item{gap:4px}
+  .item p,.item ul,.roles p{max-width:none;font-size:10px}
+  .roles h3{font-size:12.5px}
+  .skill,.side p,.side ul{font-size:10px}
+  .side .edu h3{font-size:12px}
+  h2{margin-bottom:10px}
+  .chips span{font-size:9px;padding:3px 6px}
+  .item,.roles .row{break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+
+
+<main class="sheet">
+  <header class="mast">
+    <div class="mast-top">
+      <div>
+        <h1>Imran Aziz</h1>
+        <div class="role">Product engineer · Co-founder · Apps, games, AI systems</div>
+      </div>
+      <div class="contact">
+        <span>London, UK</span>
+        <span>imran@cheezfish.com</span>
+        <a href="https://cheezfish.com">cheezfish.com</a>
+        <a href="https://github.com/cheezfish">github.com/cheezfish</a>
+      </div>
+    </div>
+    <p class="lede">I take products from idea to store listing. I built and released two apps on Google Play and the App Store myself, co-founded two companies, CAFFY and Wiskers, and have led and worked with teams across Europe, Asia and the Gulf. Robotics engineer by training, with UX, narrative and growth behind it.</p>
+    <div class="strip">
+      <div><b>2</b><span>apps live on both Google Play and the App Store</span></div>
+      <div><b>4</b><span>platforms shipped: Android, iOS, Wear OS and Apple Watch</span></div>
+      <div><b>7</b><span>machines run by one self-built automation platform</span></div>
+    </div>
+  </header>
+
+  <div class="cols">
+    <div class="main">
+
+      <section>
+        <h2>Products</h2>
+        <div class="stack-col">
+
+          <article class="item">
+            <div class="head"><h3>Bro &amp; Arrow<span class="kind">Ragdoll archery game, Unity</span></h3><span class="when">2025 – now</span></div>
+            <p>A mobile archery game in which the player steers a guided arrow, in slow motion, to protect a character crossing a bridge under attack. Version 0.7.0 is live on Google Play and the App Store. Designed, built and released by me alone.</p>
+            <ul>
+              <li>Implemented the whole game in Unity and C#: ragdoll combat with per-limb hit zones, crowd AI that coordinates enemy attacks, difficulty that adapts to player skill, 39 achievements, scoring, and tilt, touch and mouse controls.</li>
+              <li>Automated releases through the Google Play and App Store Connect APIs: build, signing, upload, staged rollout and store listings are handled by scripts rather than by hand.</li>
+              <li>Produced the launch trailer with a scripted camera-direction system, and translated the store pages into 37 languages.</li>
+              <li>Checks each change automatically before it reaches a device: compile checks, play-mode tests and an APK sanity check run on a build server.</li>
+            </ul>
+            <div class="chips"><span>Unity</span><span>C#</span><span>Google Play API</span><span>App Store Connect API</span><span>Python</span></div>
+          </article>
+
+          <article class="item">
+            <div class="head"><h3>BeatSeq<span class="kind">Drum machine for Wear OS and Apple Watch</span></h3><span class="when">Jun 2026 – now</span></div>
+            <p>A 16-step drum sequencer that runs on a smartwatch, with Android and iPhone companion apps. Version 1.8 is live on Google Play and the App Store, and the app has its own site at beatseq.cheezfish.com. Designed, built and released by me alone.</p>
+            <ul>
+              <li>Nine voices (eight synthesised, one microphone sampler), four pattern banks, per-step accent, ratchet and probability, a song mode, a Euclidean rhythm generator, swing and groove packs.</li>
+              <li>Exports WAV, stems and MIDI. About 22,000 lines of Kotlin and Swift cover Wear OS, Android, watchOS and iPhone from a shared core.</li>
+              <li>267 automated tests (158 Kotlin, 109 Swift) and a one-command check that builds every target in about 14 seconds. Tested on a physical Galaxy Watch 5 Pro and Galaxy S22.</li>
+            </ul>
+            <div class="chips"><span>Kotlin</span><span>Swift</span><span>Wear OS</span><span>watchOS</span><span>Android</span><span>XcodeGen</span><span>Gradle</span></div>
+          </article>
+
+        </div>
+      </section>
+
+      <section>
+        <h2>Ventures and systems</h2>
+        <div class="stack-col">
+
+          <article class="item">
+            <div class="head"><h3>Wiskers<span class="kind">Co-founder, B2B interactive advertising</span></h3><span class="when">2026 – now</span></div>
+            <p>Wiskers turns B2B ads into short interactive experiences: one link, no app. What a buyer explores and chooses becomes the signal that sales teams act on, in place of a form fill. I co-founded the company and build the engine and the product; my co-founder brings six years of running B2B campaigns.</p>
+            <ul>
+              <li>Built the experience engine, the company website, a private console that answers questions from the team's shared knowledge base, and a kit of small tools.</li>
+              <li>Running a first pilot, under a pilot-first commercial model: each pilot has a defined success measure, with pricing per signal to follow once there is evidence.</li>
+              <li>Pitched the company at HN12 Ignition.</li>
+            </ul>
+            <div class="chips"><span>Node.js</span><span>AI agents</span><span>Cloudflare</span><span>Docker</span><span>Obsidian</span></div>
+          </article>
+
+          <article class="item">
+            <div class="head"><h3>CAFFY<span class="kind">Co-founder, nicotine-free caffeine pouch brand</span></h3><span class="when">Nov 2024 – now</span></div>
+            <p>I co-founded CAFFY with my business partner and run it with them: the brand, the storefront at getcaffy.com and the systems behind it. The store is live and has made its first direct sales, which proved the product and the checkout. We are now pursuing institutional and wholesale partnerships.</p>
+            <ul>
+              <li>Built and launched the site, with checkout on Stripe and a Cloudflare Worker.</li>
+              <li>Run its customer database, email, social scheduling, analytics and automations on a server I administer.</li>
+              <li>Built a free caffeine-budget calculator as the top of the funnel, and an answer-sourcing process that cites FDA and EFSA figures.</li>
+            </ul>
+            <div class="chips"><span>Astro</span><span>Cloudflare Workers</span><span>Stripe</span><span>Baserow</span><span>Listmonk</span><span>Postiz</span><span>n8n</span><span>Coolify</span></div>
+          </article>
+
+          <article class="item">
+            <div class="head"><h3>Echoes<span class="kind">Location-based audio app</span></h3><span class="when">2025 – now</span></div>
+            <p>People pin voice recordings to GPS coordinates and hear what others left as they walk past. Live at echoes.cheezfish.com. I build and run it.</p>
+            <ul>
+              <li>Three separately deployed services: a web client, a Node and Express API, and an admin portal, hosted on a server I administer with Coolify.</li>
+              <li>Postgres with PostGIS for location queries, Cloudflare R2 for audio storage, Clerk for sign-in, automatic transcription and push notifications.</li>
+            </ul>
+            <div class="chips"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>PostGIS</span><span>Cloudflare R2</span><span>Clerk</span><span>Vite</span><span>Docker</span></div>
+          </article>
+
+          <article class="item">
+            <div class="head"><h3>Personal automation platform<span class="kind">Self-hosted</span></h3><span class="when">Aug 2026 – now</span></div>
+            <p>A home-built system that collects heart rate, sleep and location from my watch and phone, decides what deserves a notification, and runs AI agents against it. It spans a Mac mini, a MacBook, Raspberry Pis, a NAS and a cloud server, and is kept in sync through git.</p>
+            <ul>
+              <li>Routes every AI task through a registry of models and prompts, with local models first and cloud fallback only on an approved list.</li>
+              <li>Has its own task board, secrets rotation, watchdogs with a shared implementation, a home-automation layer and a dashboard.</li>
+              <li>Runs a live-state model of my room that agents query before answering questions about it.</li>
+            </ul>
+            <div class="chips"><span>Node.js</span><span>Python</span><span>SQLite</span><span>launchd</span><span>Docker</span><span>Ollama</span><span>MLX</span><span>Home Assistant</span></div>
+          </article>
+
+        </div>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="stack-col">
+
+          <article class="item">
+            <div class="head"><h3>Independent<span class="kind">Narrative consultant, main client DreaBenz Productions</span></h3><span class="when">Apr 2023 – now</span></div>
+            <ul>
+              <li>Ongoing writing and development for DreaBenz Productions, a US client, on a television series: pilot outline, scene work and revision notes, alongside my product work.</li>
+              <li>Tested and ghostwrote new entertainment formats for projects in pre-production.</li>
+              <li>Wrote show bibles for investors, studios and production partners.</li>
+              <li>Took contract script consulting and proofreading for film, web and TV.</li>
+            </ul>
+          </article>
+
+          <div class="roles">
+            <div class="row"><h3>Legend Digital<span class="kind">Blockchain consultant and copywriter</span></h3><span class="when">May 2022 – Mar 2023 · Dubai</span>
+              <p>Led the rebrand of four subsidiaries and upgraded their marketing tooling with scheduling, automation and machine-learning tools. Doubled followers and raised click-through by 50%. Wrote banner, editorial and social copy. Managed outreach to high-net-worth individuals and SMEs in Dubai, London, Toronto and Singapore. Represented the group at international conferences and hosted cybersecurity streams.</p></div>
+            <div class="row"><h3>Embark<span class="kind">Senior associate, growth marketing</span></h3><span class="when">Oct 2021 – Mar 2022 · Dubai</span>
+              <p>Set up the marketing frameworks and brand image. Ran content, CEO profiling and client outreach with teams in Asia and Europe. Managed blockchain consultancy, data analysis and marketing strategy.</p></div>
+            <div class="row"><h3>Health-Connected<span class="kind">UX engineer</span></h3><span class="when">Feb 2021 – Jul 2021 · London</span>
+              <p>Led a remote web team in Ukraine on an agile process. Wrote the UX copy and accessibility fixes for a suite of cognitive-stimulation web apps.</p></div>
+            <div class="row"><h3>UK Space Design Challenge<span class="kind">Competitor, then volunteer</span></h3><span class="when">2015 – 2019</span>
+              <p>Won the UKSDC twice, in 2015 and 2016. Took part in the International Space Settlement Design Competition (ISSDC) at Kennedy Space Center, then returned as a volunteer and speaker on robotics and science communication, and as a judge at Imperial College London's first EU heats.</p></div>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="side">
+
+      <section>
+        <h2>Skills</h2>
+        <dl style="margin:0">
+          <div class="skill"><dt>Build</dt><dd>Unity and C#, Kotlin and Android, Swift and watchOS, Python, JavaScript and Node, C, Java, MATLAB, assembly, SQLite, shell, Docker, machine learning and local LLM pipelines</dd></div>
+          <div class="skill"><dt>Ship</dt><dd>Google Play and App Store release, test automation, build and signing pipelines, self-hosted infrastructure</dd></div>
+          <div class="skill"><dt>Design</dt><dd>UX research and design, interaction design, accessibility, narrative and script development</dd></div>
+          <div class="skill"><dt>Grow</dt><dd>Growth and content marketing, brand identity, client outreach, analytics, copywriting and technical writing, process automation, public speaking, blockchain and Web3</dd></div>
+        </dl>
+      </section>
+
+      <section class="edu">
+        <h2>Education</h2>
+        <h3>Queen Mary, University of London</h3>
+        <span class="when">B.Eng Robotics, 2:1 · Jul 2020</span>
+        <p>Specialised in UX and human-computer interaction, with electrical, mechanical and computer engineering. Robotics course representative and Enactus competitor. Programming in Python, C, MATLAB, Java, assembly, JavaScript, HTML and CSS.</p>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Google Analytics (Power User)</li>
+          <li>Bloomberg Financial Market Concepts</li>
+          <li>Datacamp Python (Intermediate)</li>
+          <li>Keysight Oscilloscope Workshop</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Outside work</h2>
+        <ul class="life">
+          <li><b>Music.</b> I produce, play guitar and used to DJ on university radio.</li>
+          <li><b>Hardware.</b> 3D printing, device repair, a Flipper Zero, and taking things apart to see how they talk.</li>
+          <li><b>Electric skating.</b> I ride and tinker with e-skateboards.</li>
+          <li><b>Screenwriting.</b> I study the craft as well as get paid for it.</li>
+          <li><b>Space.</b> Twice UK space-design champion, still looking up.</li>
+          <li><b>Bars.</b> Founded my university's cocktail society.</li>
+        </ul>
+      </section>
+
+    </aside>
+  </div>
+</main>
